@@ -1,0 +1,30 @@
+# CUDA, C++ and linker output
+*.exe
+*.out
+*.obj
+*.o
+*.lib
+*.dll
+*.a
+*.ptx
+*.cubin
+*.fatbin
+*.pdb
+*.ilk
+*.exp
+
+# Local builds and temporary files
+build/
+bin/
+Debug/
+Release/
+tmp/
+*.tmp
+*.log
+
+# Local settings and study material
+.vscode/
+.vs/
+*.pdf
+Thumbs.db
+.DS_Store
