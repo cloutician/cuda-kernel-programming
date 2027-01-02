@@ -8,7 +8,7 @@ CUDA C++ examples and benchmarks organised by chapter of *Programming Massively 
 | --- | --- | --- |
 | 01 | Introduction | Reading complete |
 | 02 | [Heterogeneous data-parallel computing](02-Heterogeneous-Data-Parallel-Computing/) | Examples and benchmarks complete |
-| 03 | Multidimensional grids and data | Next |
+| 03 | [Multidimensional grids and data](03-Multidimensional-Grids-and-Data/) | In progress · RGB to grayscale |
 
 ## Start with vector addition
 

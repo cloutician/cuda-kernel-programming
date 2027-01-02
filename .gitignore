@@ -28,3 +28,8 @@ tmp/
 *.pdf
 Thumbs.db
 .DS_Store
+
+# Local Chapter 3 input and generated images
+/03-Multidimensional-Grids-and-Data/Experiments/Screenshot*.png
+/03-Multidimensional-Grids-and-Data/Experiments/grayscale.png
+/03-Multidimensional-Grids-and-Data/Experiments/grayscale_measured.png

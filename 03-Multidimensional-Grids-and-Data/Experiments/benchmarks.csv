@@ -1,0 +1,2 @@
+width,height,pixels,input_bytes,output_bytes,block_x,block_y,blocks,threads_launched,kernel_repetitions,cpu_ms,h2d_ms,kernel_total_ms,kernel_mean_ms,d2h_ms,estimated_gpu_ms,effective_GB_per_s,kernel_speedup,estimated_overall_speedup,mismatches,tolerance
+2880,1800,5184000,15552000,5184000,16,16,20340,5207040,500000,6.661100,3.210900,32011.427734,0.064023,1.744600,5.019523,323.884335,104.042532,1.327038,0,1
